@@ -14,4 +14,4 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: deploy application
-              run : echo " Deploy application to ${{ inputs.environment }} environment"
+              run : echo " Deploy application to ${{ inputs.environment }} environment- from gh workflow run manual.yml"
