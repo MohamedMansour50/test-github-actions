@@ -6,4 +6,4 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: print incident details
-              run: echo "Incident details:" ${{ github.event.client_payload.incident_details }}
+              run: echo "Incident report"
