@@ -1,9 +1,17 @@
 on:
     workflow_dispatch:
-        
+      inputs:
+        environment:
+          description: 'choose Environment to deploy'
+          required: true   # mandatory input
+          default: 'staging' # to protect against accidental deployments to production
+          type: choice
+          options:
+            - staging
+            - production
 jobs:
     deploy:
         runs-on: ubuntu-latest
         steps:
             - name: deploy application
-              run : echo " Deploy app"
+              run : echo " Deploy application to ${{ inputs.environment }} environment"
